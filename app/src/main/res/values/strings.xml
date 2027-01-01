@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">QuizApp</string>
+
+    <!-- Питання -->
+    <string name="q1">Android побудований на ядрі Linux?</string>
+    <string name="q2">HTTP шифрує дані під час передачі?</string>
+    <string name="q3">Kotlin працює разом із кодом на Java?</string>
+    <string name="q4">Git і GitHub — це одне й те саме?</string>
+    <string name="q5">В одному байті 8 бітів?</string>
+    <string name="q6">Пароль 123456 є надійним?</string>
+    <string name="q7">APK — це файл для встановлення Android-додатка?</string>
+    <string name="q8">Віджет ImageButton походить від TextView?</string>
+    <string name="q9">Фішинг — це виманювання даних обманом?</string>
+    <string name="q10">Стандартний порт HTTPS — 80?</string>
+
+    <!-- Відповіді -->
+    <string name="a1">Так, Android використовує ядро Linux.</string>
+    <string name="a2">Ні, дані шифрує HTTPS.</string>
+    <string name="a3">Так, Kotlin сумісний із Java.</string>
+    <string name="a4">Ні: Git — програма, GitHub — сайт для репозиторіїв.</string>
+    <string name="a5">Так, 1 байт = 8 бітів.</string>
+    <string name="a6">Ні, його підбирають одним із перших.</string>
+    <string name="a7">Так, APK — це інсталяційний файл.</string>
+    <string name="a8">Ні, ImageButton походить від ImageView.</string>
+    <string name="a9">Так, фішинг — це обман заради даних.</string>
+    <string name="a10">Ні, HTTPS використовує порт 443.</string>
+
+    <!-- Повідомлення і підписи -->
+    <string name="correct">Правильно!</string>
+    <string name="incorrect">Неправильно!</string>
+    <string name="score">Бали: %1$d. Відповідей: %2$d із %3$d</string>
+    <string name="result">Кінець! Ваш результат: %1$d із %2$d.\nСтрілка вправо — почати знову.</string>
+    <string name="yes">Так</string>
+    <string name="no">Ні</string>
+    <string name="next">Наступне питання</string>
+    <string name="prev">Попереднє питання</string>
+</resources>
